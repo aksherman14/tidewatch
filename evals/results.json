@@ -1,0 +1,34 @@
+{
+ "weeks": 200,
+ "rules": {
+  "lag": {
+   "faults": 304,
+   "found": 300,
+   "false": 0,
+   "delay": 2.0
+  },
+  "traffic": {
+   "faults": 86,
+   "found": 82,
+   "false": 0,
+   "delay": 2.0
+  },
+  "silent": {
+   "faults": 106,
+   "found": 106,
+   "false": 0,
+   "delay": 2.0
+  },
+  "disk": {
+   "faults": 94,
+   "found": 82,
+   "false": 0,
+   "delay": 43.5
+  }
+ },
+ "found": 570,
+ "faults": 590,
+ "false": 0,
+ "forecast_days_off": 0.03,
+ "missed": 20
+}
